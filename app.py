@@ -107,7 +107,7 @@ def calcular_totales(preset_nombre: str, n_invitados: int, valores_var_pp: dict,
 # ===============================
 # UI
 # ===============================
-st.title("💒 Planner de Presupuesto de Boda")
+st.title("Planner de Presupuesto de Boda")
 st.caption(
     "Estructura lógica: **solo** los costos que escalan con asistentes se calculan por invitado (actualmente Banquetería). "
     "El resto son costos **fijos** del evento."
